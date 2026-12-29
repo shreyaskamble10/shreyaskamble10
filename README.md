@@ -67,6 +67,7 @@ A technical interview preparation quiz application that helps learners practise 
 
 - **GitHub:** [@shreyaskamble10](https://github.com/shreyaskamble10)
 - **Email:** kambleshreyash30@gmail.com
+- **linkedin:** (https://www.linkedin.com/in/shreyas-kamble-810091261/)
 
 ---
 
