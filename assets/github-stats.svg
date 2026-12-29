@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190"><rect width="495" height="190" rx="12" fill="#1a1b27" stroke="#414868"/><text x="25" y="40" fill="#7aa2f7" font-family="Arial,sans-serif" font-size="18" font-weight="bold">GitHub Statistics</text><text x="25" y="95" fill="#a9b1d6" font-family="Arial,sans-serif" font-size="14">Statistics will appear after the first GitHub Actions run.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" role="img" aria-label="GitHub statistics">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1b27"/><stop offset="100%" stop-color="#24283b"/></linearGradient></defs>
+<rect width="100%" height="100%" rx="12" fill="url(#bg)" stroke="#414868"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif} .title{fill:#7aa2f7;font-size:18px;font-weight:700} .label{fill:#a9b1d6;font-size:13px} .value{fill:#c0caf5;font-size:23px;font-weight:700}</style>
+<text x="25" y="34" class="title">GitHub Statistics</text>
+<text x="28" y="83" class="value">5</text>
+<text x="28" y="102" class="label">Public repositories</text>
+<text x="265" y="83" class="value">0</text>
+<text x="265" y="102" class="label">Followers</text>
+<text x="28" y="151" class="value">4</text>
+<text x="28" y="170" class="label">Total stars</text>
+<text x="265" y="151" class="value">0</text>
+<text x="265" y="170" class="label">Total forks</text>
+<text x="470" y="178" text-anchor="end" fill="#565f89" font-size="9">Updated 2026-12-29</text>
+</svg>
