@@ -1,50 +1,71 @@
-
 # Hi, I'm Shreyas Shivaji Kamble 👋
 
-Final-year Computer Engineering student passionate about building reliable software, web applications. Focused on Java, Html, Css, JavaScript, React, and Node.
+### Computer Engineering Student | Aspiring Software Developer
+
+I'm pursuing a **B.Tech in Computer Engineering** (expected 2027) and building practical web applications while strengthening my software development fundamentals.
+
+I'm interested in **Software Developer and Full-Stack Developer internship opportunities**. I enjoy learning by building projects, solving problems, and improving my code through hands-on practice.
 
 ---
 
-### 💻 Tech Stack & Tools
+## 🛠️ Skills & Technologies
 
-- **Languages:** Java, HTML, CSS, JavaScript. 
-- **Frontend & Backend:** React.js, Node.js, Express, SQL
-- **Tools & Platforms:** Git, GitHub, VS Code, Antigravity
+**Programming**
+- Java (Beginner)
+- JavaScript
+- Python
+
+**Frontend**
+- HTML5, CSS3
+- React.js
+- Tailwind CSS
+
+**Backend & Database**
+- Python, FastAPI
+- Firebase
+- REST APIs
+- SQL (Fundamentals)
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Postman
+- Antigravity
 
 ---
 
-### 🚀 Key Projects
+## 🚀 Featured Projects
 
-- **Smart Biometric Attendance System:** dual-verification attendance system integrating camera, wifi networking and web devlopment.
-- **Smart Resume Analyzer:** NLP-assisted web tool parsing and matching technical skill sets from resumes against role descriptions.
-- **Bus Reservation System:** Core booking and schedule management platform with seat allocation workflows.
+### 1. Smart Attendance System — In Progress
+A web-based attendance system designed with multiple verification steps to help reduce proxy attendance.
+- Student, Teacher, and HOD workflows
+- Wi-Fi-based attendance validation
+- Face verification and basic liveness checks
+- **Tech:** React, Vite, Tailwind CSS, Firebase, Python, FastAPI, OpenCV
+
+### 2. ByteQuiz — In Progress
+A technical interview preparation quiz application that helps learners practise questions across different technologies.
+- Technology-based quiz categories
+- Interview-style multiple-choice questions
+- Instant answer feedback
+- **Tech:** HTML, CSS, JavaScript
 
 ---
 
-### 📊 GitHub Activity
+## 📈 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreyaskamble10&show_icons=true&theme=radical&hide_border=true" alt="Shreyas's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyaskamble10&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shreyaskamble10&show_icons=true&theme=transparent&hide_border=true" alt="Shreyas's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyaskamble10&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
 </p>
 
 ---
 
-### 📬 Connect With Me
+## 🤝 Connect With Me
 
+- **GitHub:** [@shreyaskamble10](https://github.com/shreyaskamble10)
 - **Email:** kambleshreyash30@gmail.com
 
-<!--
-**shreyaskamble10/shreyaskamble10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Currently learning, building, and preparing for software development opportunities.*
