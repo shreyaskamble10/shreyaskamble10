@@ -39,7 +39,7 @@ def get_all_repositories():
 def svg_start(width, height, title):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(title)}">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1b27"/><stop offset="100%" stop-color="#24283b"/></linearGradient></defs>
-<rect width="100%" height="100%" rx="28" fill="url(#bg)" stroke="#414868"/>
+<rect width="100%" height="100%" rx="42" fill="url(#bg)" stroke="#414868"/>
 <style>text{{font-family:Segoe UI,Arial,sans-serif}} .title{{fill:#7aa2f7;font-size:18px;font-weight:700}} .label{{fill:#a9b1d6;font-size:13px}} .value{{fill:#c0caf5;font-size:23px;font-weight:700}}</style>'''
 
 def write_stats(user, repos):
