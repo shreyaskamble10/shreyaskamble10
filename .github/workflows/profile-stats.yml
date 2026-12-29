@@ -35,5 +35,6 @@ jobs:
             echo "Statistics cards are already up to date."
           else
             git commit -m "Update GitHub profile statistics"
+            git pull --rebase origin main
             git push
           fi
