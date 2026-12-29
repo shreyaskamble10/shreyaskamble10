@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="250" viewBox="0 0 495 250" role="img" aria-label="Most used programming languages">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1b27"/><stop offset="100%" stop-color="#24283b"/></linearGradient></defs>
-<rect width="100%" height="100%" rx="12" fill="url(#bg)" stroke="#414868"/>
+<rect width="100%" height="100%" rx="28" fill="url(#bg)" stroke="#414868"/>
 <style>text{font-family:Segoe UI,Arial,sans-serif} .title{fill:#7aa2f7;font-size:18px;font-weight:700} .label{fill:#a9b1d6;font-size:13px} .value{fill:#c0caf5;font-size:23px;font-weight:700}</style>
 <text x="25" y="34" class="title">Most Used Languages</text>
 <rect x="25.00" y="57" width="244.05" height="10" rx="3" fill="#7aa2f7"/>
