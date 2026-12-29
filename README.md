@@ -55,8 +55,16 @@ A technical interview preparation quiz application that helps learners practise 
 ## 📈 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreyaskamble10&show_icons=true&theme=transparent&hide_border=true" alt="Shreyas's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyaskamble10&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+  <img
+    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=shreyaskamble10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    alt="Shreyas's GitHub statistics"
+    width="49%"
+  />
+  <img
+    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=shreyaskamble10&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most used programming languages"
+    width="49%"
+  />
 </p>
 
 ---
